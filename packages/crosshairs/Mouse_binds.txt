@@ -1,0 +1,5 @@
+//Pedro's binds for dynamic crosshair - enjoy!
+
+bind "MOUSE1" [attack; crosshairsize 20; onrelease [crosshairsize 15]]
+
+bind "MOUSE2" [hudgun 0; fov 25; sensitivity 2; crosshairsize 40; bind "MOUSE1" [attack; crosshairsize 50; onrelease [crosshairsize 40]]; onrelease [hudgun 1; fov 120; sensitivity 9; crosshairsize 15; bind "MOUSE1" [attack; crosshairsize 20; onrelease [crosshairsize 15]]] ]

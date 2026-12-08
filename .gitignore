@@ -1,0 +1,17 @@
+shadows.dat
+config/authpreprivate.cfg
+config/authprivate.cfg
+config/history
+config/init.cfg
+config/saved*.cfg
+config/servers.cfg
+config/configtemplates.zip
+config/mapmodelattributes.cfg
+config/entropy.dat
+config/servervita*
+clientlog*.txt
+dumpmapconfig.txt
+packetlog.txt
+profile/*
+logs/*
+.DS_Store
